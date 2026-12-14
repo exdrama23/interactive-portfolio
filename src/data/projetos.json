@@ -801,6 +801,112 @@
         "Tailwind CSS"
       ],
       "description": "O portfólio combina uma introdução em pixel art, um carrossel curvo renderizado em WebGL e um livro em perspectiva para apresentar a trajetória. Cada seção tem sua própria coreografia de entrada, e a troca de rota usa uma transição de carregamento compartilhada.\n\nO acervo em /projetos organiza os trabalhos por área e mantém o mesmo componente de cartão da home. A implementação em React e TypeScript usa Three.js e React Three Fiber para as cenas, GSAP e Framer Motion para o movimento, e Tailwind para o sistema visual. O código respeita prefers-reduced-motion nas animações principais."
+    },
+    {
+      "id": "fprtt-lampada",
+      "featured": false,
+      "categories": [
+        "Front-end & UI",
+        "Acadêmico"
+      ],
+      "kicker": "Atividade acadêmica · HTML + CSS + JS",
+      "title": "Lâmpada",
+      "caption": "Lâmpada que acende e apaga com clique ou teclado, com estado acessível e troca de imagem.",
+      "image": "/projetos/fprtt-lampada.png",
+      "alt": "Lâmpada apagada ao centro de um fundo radial escuro",
+      "company": {
+        "name": "Atividade da unidade",
+        "logo": "",
+        "url": ""
+      },
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://fprtt-lampada.vercel.app"
+        },
+        {
+          "label": "Repositório",
+          "url": "https://github.com/exdrama23/fprtt-lampada"
+        }
+      ],
+      "summary": "Interruptor de lâmpada em página única: alterna entre apagada e acesa, inclusive pelo teclado.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "description": "A atividade parte de uma imagem de lâmpada apagada e cria a interação de acender e apagar. O estado fica no próprio elemento, com aria-pressed e aria-label atualizados, e a troca de imagem é feita no DOM.\n\nO clique, o Enter e o Espaço disparam a mesma ação, então a página funciona sem mouse. O layout usa um fundo radial para destacar a lâmpada e se mantém centralizado em qualquer tamanho de tela."
+    },
+    {
+      "id": "fprtt-calculadora",
+      "featured": false,
+      "categories": [
+        "Front-end & UI",
+        "Acadêmico"
+      ],
+      "kicker": "Atividade acadêmica · HTML + CSS + JS",
+      "title": "Calculadora",
+      "caption": "Calculadora de quatro operações com display digital, suporte a teclado e validação de expressão.",
+      "image": "/projetos/fprtt-calculadora.png",
+      "alt": "Calculadora escura com display de sete segmentos e teclado numérico",
+      "company": {
+        "name": "Atividade da unidade",
+        "logo": "",
+        "url": ""
+      },
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://fprtt-calculadora.vercel.app"
+        },
+        {
+          "label": "Repositório",
+          "url": "https://github.com/exdrama23/fprtt-calculadora"
+        }
+      ],
+      "summary": "Calculadora de quatro operações que aceita cliques e teclado, com backspace, limpar e tratamento de erro.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "description": "A calculadora monta a expressão conforme os botões são pressionados e resolve no sinal de igual. O display usa a fonte DS-Digital para imitar um visor de sete segmentos, e o teclado do computador mapeia números, operadores, Enter, Backspace e Esc.\n\nAntes de calcular, a expressão é validada por expressão regular; divisões inválidas e resultados não finitos mostram erro em vez de quebrar a página. O link de retorno ao portfólio fica no topo, sem interferir no cálculo."
+    },
+    {
+      "id": "fprtt-lista-tarefas",
+      "featured": false,
+      "categories": [
+        "Front-end & UI",
+        "Acadêmico"
+      ],
+      "kicker": "Atividade acadêmica · HTML + CSS + JS",
+      "title": "Lista de Tarefas",
+      "caption": "Lista de tarefas em memória com inclusão, remoção e foco gerenciado.",
+      "image": "/projetos/fprtt-lista-tarefas.png",
+      "alt": "Campo de nova tarefa e lista com itens e botões de remover",
+      "company": {
+        "name": "Atividade da unidade",
+        "logo": "",
+        "url": ""
+      },
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://fprtt-lista-tarefas.vercel.app"
+        },
+        {
+          "label": "Repositório",
+          "url": "https://github.com/exdrama23/fprtt-lista-tarefas"
+        }
+      ],
+      "summary": "Lista de tarefas simples: adicionar pelo formulário, remover por item e manter o foco no campo.",
+      "techs": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "description": "A lista nasce de um formulário com campo de texto e botão de adicionar. Cada tarefa vira um item com botão de remover próprio, e o foco volta ao campo depois de incluir, para digitar a próxima sem clicar.\n\nA atividade mantém tudo em memória, como proposto: recarregar a página zera a lista. Os rótulos dos botões são nomeados por tarefa para leitores de tela."
     }
   ]
 }
